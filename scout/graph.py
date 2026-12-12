@@ -95,7 +95,7 @@ def build_graph(model, job_tool=search_jobs, checkpointer=None):
                             f"Should we search across {result.location} "
                             "or focus on a particular city or region?"
                         )
-                        
+
             # Check required fields.
             if (
                 not result.role.strip()
@@ -365,8 +365,12 @@ def build_graph(model, job_tool=search_jobs, checkpointer=None):
             ),
             Insight(
                 finding=f"Skills (posting counts): {m['skills']}",
-                confidence=confidence(n),
-                evidence_count=n,
+                confidence=confidence(
+                    m["skills"][0][1] if m["skills"] else 0
+                ),
+                evidence_count=(
+                    m["skills"][0][1] if m["skills"] else 0
+                ),
             ),
             Insight(
                 finding=(
