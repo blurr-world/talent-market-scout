@@ -29,37 +29,99 @@ def build_graph(model, job_tool=search_jobs, checkpointer=None):
         try:
             result = structured(
                 Intake,
-                "Extract the hiring request. "
-                "Ask 1-3 questions if role, location or country "
-                "is ambiguous; otherwise questions must be empty. "
-                "Do not assume an engineering specialty. "
-                "Country must be an Adzuna country code. "
-                "Preserve optional hiring details. Input: "
-                + json.dumps(
-                    {"request": s["request"], "answers": s.get("questions", [])}
-                ),
+                """
+                Extract structured hiring requirements.
+
+                A request is ambiguous if:
+                - The job role is too generic.
+                - The engineering specialty is unspecified.
+                - The location is unclear.
+                - Multiple occupations could match the request.
+
+                Generic roles include Engineer, Developer,
+                Analyst, Manager and Consultant.
+
+                For example:
+                "Engineer, Texas" is ambiguous.
+                Ask which engineering specialty is required
+                and whether the search should cover all of Texas
+                or a specific city.
+
+                "Software Engineer, Austin, Texas, USA"
+                is sufficiently clear.
+
+                Consider all previous clarification answers.
+
+                If the request is ambiguous, return 1-3
+                targeted questions.
+
+                If the request is clear, return an empty
+                questions list.
+
+                Country must be an Adzuna country code.
+                Do not invent missing hiring requirements.
+
+                Input:
+                """
+                + json.dumps({
+                    "request": s["request"],
+                    "answers": s.get("questions", [])
+                })
             )
 
+            generic_roles = {
+                "engineer",
+                "developer",
+                "analyst",
+                "manager",
+                "consultant",
+                "specialist",
+                "technician",
+                "designer",
+                "architect"
+            }
+
+            # Deterministic ambiguity check.
+            if result.role.strip().lower() in generic_roles:
+
+                if not result.questions:
+                    result.questions = [
+                        f"What specific type of {result.role} "
+                        "are you hiring for?"
+                    ]
+
+                    if not s.get("questions"):
+                        result.questions.append(
+                            f"Should we search across {result.location} "
+                            "or focus on a particular city or region?"
+                        )
+                        
+            # Check required fields.
             if (
-                not result.role
-                or not result.location
+                not result.role.strip()
+                or not result.location.strip()
                 or result.country not in CURRENCIES
             ):
                 if not result.questions:
                     result.questions = [
-                        "Specify the exact job role, location " "and supported country."
+                        "Please specify the exact job role, "
+                        "location and country."
                     ]
-
-            return {"intake": result.model_dump()}
+            return {
+                "intake": result.model_dump()
+            }
 
         except RuntimeError:
             return {
                 "intake": Intake(
                     questions=[
-                        "What role, city or region, and country " "should we research?"
+                        "What specific role, city or region, "
+                        "and country should we research?"
                     ]
                 ).model_dump(),
-                "errors": s.get("errors", []) + ["Intake model failed"],
+                "errors": s.get("errors", []) + [
+                    "Intake model failed"
+                ]
             }
 
     # Node 2: Human-in-the-loop clarification.

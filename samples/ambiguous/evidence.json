@@ -1,0 +1,2010 @@
+{
+  "metrics": {
+    "relevant": 51,
+    "fetched": 102,
+    "assessed": 102,
+    "recent_7d": 16,
+    "dated": 51,
+    "employers": [
+      [
+        "mercor",
+        8
+      ],
+      [
+        "jpmorganchase",
+        4
+      ],
+      [
+        "kyndryl",
+        3
+      ],
+      [
+        "blackrock",
+        2
+      ],
+      [
+        "weekday ai",
+        2
+      ]
+    ],
+    "skills": [
+      [
+        "python",
+        6
+      ],
+      [
+        "ai",
+        2
+      ],
+      [
+        "gcp cloud build",
+        1
+      ],
+      [
+        "jenkins",
+        1
+      ],
+      [
+        "aws codepipeline",
+        1
+      ],
+      [
+        "kubernetes",
+        1
+      ],
+      [
+        "bitbucket pipelines",
+        1
+      ],
+      [
+        "azure pipelines",
+        1
+      ],
+      [
+        "github actions",
+        1
+      ],
+      [
+        "mcp",
+        1
+      ]
+    ],
+    "salary_n": 4,
+    "salary_coverage": 7.8,
+    "median": 575000,
+    "q1": 435713,
+    "q3": 768750,
+    "evidence_ids": [
+      "5976272692",
+      "5992085908",
+      "5967979864",
+      "6001447985",
+      "5973147305",
+      "5979852880",
+      "5967019240",
+      "5982515096",
+      "5981463743",
+      "5986475389",
+      "5971227791",
+      "5994548603",
+      "5982300438",
+      "6000804846",
+      "5980539559",
+      "5982515097",
+      "5972853803",
+      "5983334054",
+      "5995665912",
+      "6000805293",
+      "5979849380",
+      "5979851295",
+      "5974799320",
+      "5975257152",
+      "5995665835",
+      "5991126514",
+      "5999905802",
+      "5970900845",
+      "5996262318",
+      "5982300356",
+      "5968976241",
+      "5977317619",
+      "5978633049",
+      "5994258020",
+      "5989790101",
+      "5998118271",
+      "6001368443",
+      "6001462167",
+      "5984617660",
+      "5983264205",
+      "5983264206",
+      "5999172751",
+      "5982515093",
+      "5982515092",
+      "5987935206",
+      "5982515099",
+      "5989014432",
+      "5995512777",
+      "5999169767",
+      "5970539526",
+      "5989222080"
+    ]
+  },
+  "questions": [
+    {
+      "asked": [
+        "What engineering specialty are you looking for, such as software, mechanical, or electrical?",
+        "Could you please specify a particular city or region within India for this role?"
+      ],
+      "answer": "ai engineer"
+    },
+    {
+      "asked": [
+        "Could you please specify a particular city or region within India for this role?"
+      ],
+      "answer": "mumbai"
+    }
+  ],
+  "search_plan": {
+    "titles": [
+      "AI Engineer",
+      "Artificial Intelligence Engineer",
+      "Machine Learning Engineer",
+      "AI Developer"
+    ],
+    "days": 30,
+    "target": 50
+  },
+  "query_history": [
+    {
+      "country": "in",
+      "days": 30,
+      "page": 1,
+      "title": "AI Engineer",
+      "location": "mumbai"
+    },
+    {
+      "country": "in",
+      "title": "Artificial Intelligence Engineer",
+      "days": 30,
+      "page": 1,
+      "location": "mumbai"
+    },
+    {
+      "page": 1,
+      "days": 30,
+      "title": "Machine Learning Engineer",
+      "country": "in",
+      "location": "mumbai"
+    },
+    {
+      "page": 1,
+      "days": 30,
+      "title": "AI Developer",
+      "country": "in",
+      "location": "mumbai"
+    }
+  ],
+  "postings": [
+    {
+      "id": "5976272692",
+      "title": "AI Engineer",
+      "employer": "GoldenSource",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-23T22:44:19Z",
+      "url": "https://www.adzuna.in/details/5976272692?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5976272692",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5992085908",
+      "title": "Lead AI Engineer",
+      "employer": "Baker Hughes",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-06T12:42:04Z",
+      "url": "https://www.adzuna.in/details/5992085908?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5992085908",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5967979864",
+      "title": "AI Engineer Haptik",
+      "employer": "TalentRover LLP",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-16T22:20:22Z",
+      "url": "https://www.adzuna.in/details/5967979864?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": 600000,
+      "salary_max": 600000,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5967979864",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "6001447985",
+      "title": "Evergreen - AI Engineer, AI FDE",
+      "employer": "Databricks",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-12T22:23:00Z",
+      "url": "https://www.adzuna.in/details/6001447985?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "6001447985",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5973147305",
+      "title": "Application & AI Operations Engineer",
+      "employer": "TALPRO INDIA PRIVATE LIMITED",
+      "location": "Andheri, Mumbai",
+      "created": "2026-11-20T22:52:39Z",
+      "url": "https://www.adzuna.in/details/5973147305?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5973147305",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5979852880",
+      "title": "Manager AI/ML Engineer",
+      "employer": "Pfizer",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-26T22:13:00Z",
+      "url": "https://www.adzuna.in/details/5979852880?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5979852880",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5967019240",
+      "title": "Senior AI Implementation Engineer",
+      "employer": "Third Bridge",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-15T22:27:35Z",
+      "url": "https://www.adzuna.in/details/5967019240?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5967019240",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5982515096",
+      "title": "Cybersecurity Engineer - AI Specialist",
+      "employer": "Mercor",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-29T15:10:37Z",
+      "url": "https://www.adzuna.in/details/5982515096?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5982515096",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5981463743",
+      "title": "AI/ML Engineer, Aladdin Data, VP",
+      "employer": "BlackRock",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-28T12:38:46Z",
+      "url": "https://www.adzuna.in/details/5981463743?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5981463743",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5986475389",
+      "title": "DGM - AI Quality Engineering & Test Automation",
+      "employer": "SNV Aviation",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-02T22:19:12Z",
+      "url": "https://www.adzuna.in/details/5986475389?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5986475389",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5971227791",
+      "title": "AI/ML Engineer, Aladdin Data, Associate",
+      "employer": "BlackRock",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-19T12:38:31Z",
+      "url": "https://www.adzuna.in/details/5971227791?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5971227791",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5994548603",
+      "title": "Full Stack Engineer - AI",
+      "employer": "Weekday AI",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-08T18:22:14Z",
+      "url": "https://www.adzuna.in/details/5994548603?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5994548603",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5982300438",
+      "title": "GTM ENGINEER AI SOLUTIONS",
+      "employer": "LTM",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-29T09:41:51Z",
+      "url": "https://www.adzuna.in/details/5982300438?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5982300438",
+        "relevant": true,
+        "skills": [
+          "Python"
+        ]
+      }
+    },
+    {
+      "id": "6000804846",
+      "title": "Forward Deployed Engineer - AI",
+      "employer": "Kyndryl",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-12T12:46:15Z",
+      "url": "https://www.adzuna.in/details/6000804846?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "6000804846",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5980539559",
+      "title": "Customer Success Engineer - AI SaaS",
+      "employer": "Mercor",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-27T15:08:49Z",
+      "url": "https://www.adzuna.in/details/5980539559?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5980539559",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5982515097",
+      "title": "Chip Design Engineer - AI Focus",
+      "employer": "Mercor",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-29T15:10:37Z",
+      "url": "https://www.adzuna.in/details/5982515097?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5982515097",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5972853803",
+      "title": "Founding Engineer AI Full Stack",
+      "employer": "Weekday AI",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-20T18:18:31Z",
+      "url": "https://www.adzuna.in/details/5972853803?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5972853803",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5983334054",
+      "title": "Senior ML Engineer - AI Labs",
+      "employer": "IDFC FIRST Bank",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-30T18:17:22Z",
+      "url": "https://www.adzuna.in/details/5983334054?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5983334054",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5995665912",
+      "title": "AI Platform Adoption Engineer - Run",
+      "employer": "Cognizant",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-09T12:44:00Z",
+      "url": "https://www.adzuna.in/details/5995665912?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5995665912",
+        "relevant": true,
+        "skills": [
+          "Jenkins",
+          "GitHub Actions",
+          "Azure Pipelines",
+          "AWS CodePipeline",
+          "GCP Cloud Build",
+          "Bitbucket Pipelines",
+          "Kubernetes"
+        ]
+      }
+    },
+    {
+      "id": "6000805293",
+      "title": "Principal Forward Deployed Engineer - AI",
+      "employer": "Kyndryl",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-12T12:46:18Z",
+      "url": "https://www.adzuna.in/details/6000805293?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "6000805293",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5979849380",
+      "title": "Senior Developer, AI Platform Engineering (UX Designer / UI Developer)",
+      "employer": "Ares Operations",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-26T22:10:03Z",
+      "url": "https://www.adzuna.in/details/5979849380?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5979849380",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5979851295",
+      "title": "Senior Associate, AI Platform Engineer (Senior Front-End Engineer)",
+      "employer": "Ares Operations",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-26T22:11:58Z",
+      "url": "https://www.adzuna.in/details/5979851295?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5979851295",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5974799320",
+      "title": "AI Outcome Customer Engineer, Google Cloud",
+      "employer": "Google",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-22T12:37:00Z",
+      "url": "https://www.adzuna.in/details/5974799320?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5974799320",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5975257152",
+      "title": "AI Outcome Customer Engineer, Google Cloud",
+      "employer": "Google",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-22T22:28:32Z",
+      "url": "https://www.adzuna.in/details/5975257152?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5975257152",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5995665835",
+      "title": "AI Platform Adoption Engineer Build (Architect)",
+      "employer": "Cognizant",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-09T12:44:00Z",
+      "url": "https://www.adzuna.in/details/5995665835?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5995665835",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5995665836",
+      "title": "AI Platform Customization Engineer - Run (Architect)",
+      "employer": "Cognizant",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-09T12:44:00Z",
+      "url": "https://www.adzuna.in/details/5995665836?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5995665836",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5991126514",
+      "title": "AGENTIC AI",
+      "employer": "Mobillor",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-05T18:46:29Z",
+      "url": "https://www.adzuna.in/details/5991126514?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": 850000,
+      "salary_max": 1700000,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5991126514",
+        "relevant": true,
+        "skills": [
+          "Python",
+          "Microsoft Agent Framework",
+          "MCP",
+          "A2A",
+          "Multi-Agent Design",
+          "Azure AI",
+          "Microsoft Foundry",
+          "Azure OpenAI",
+          "Azure AI Search",
+          "Document Intelligence",
+          "Container Apps",
+          "Azure API Management",
+          "REST APIs",
+          "Event Hubs",
+          "Salesforce"
+        ]
+      }
+    },
+    {
+      "id": "5993599056",
+      "title": "Data Scientist",
+      "employer": "Koantek",
+      "location": "Agripada, Mumbai",
+      "created": "2026-12-08T00:54:01Z",
+      "url": "https://www.adzuna.in/details/5993599056?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5993599056",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5993599057",
+      "title": "Senior Data Scientist",
+      "employer": "Koantek",
+      "location": "Agripada, Mumbai",
+      "created": "2026-12-08T00:54:01Z",
+      "url": "https://www.adzuna.in/details/5993599057?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5993599057",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5999905802",
+      "title": "Senior Software Engineer, Applied AI and Customer Solutions",
+      "employer": "Cousera Internal Rehire",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-11T22:15:25Z",
+      "url": "https://www.adzuna.in/details/5999905802?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5999905802",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5970900845",
+      "title": "Lead Artificial Intelligence Engineer ID87377",
+      "employer": "AgileEngine",
+      "location": "Vileparle West, Mumbai",
+      "created": "2026-11-19T06:41:59Z",
+      "url": "https://www.adzuna.in/details/5970900845?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5970900845",
+        "relevant": true,
+        "skills": [
+          "RAG",
+          "vector databases",
+          "LLM APIs",
+          "Terraform",
+          "Rego policies"
+        ]
+      }
+    },
+    {
+      "id": "5996262318",
+      "title": "Lead Software Engineer - Python, AWS, AI",
+      "employer": "JPMorganChase",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-09T22:21:54Z",
+      "url": "https://www.adzuna.in/details/5996262318?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5996262318",
+        "relevant": true,
+        "skills": [
+          "Python",
+          "AWS",
+          "AI"
+        ]
+      }
+    },
+    {
+      "id": "5964475182",
+      "title": "Talent Acquisition Specialist",
+      "employer": "Sia",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-13T18:12:50Z",
+      "url": "https://www.adzuna.in/details/5964475182?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5964475182",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5998304260",
+      "title": "Sr. Director of Software Engineering - Data and AI Analytics",
+      "employer": "JPMorganChase",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-11T01:39:30Z",
+      "url": "https://www.adzuna.in/details/5998304260?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5998304260",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5998155922",
+      "title": "Sr. Director of Software Engineering - Data and AI Analytics",
+      "employer": "JPMorganChase",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-10T22:34:43Z",
+      "url": "https://www.adzuna.in/details/5998155922?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5998155922",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5982300356",
+      "title": "AI Techno functional applicant",
+      "employer": "ICICI Bank Limited",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-29T09:41:51Z",
+      "url": "https://www.adzuna.in/details/5982300356?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5982300356",
+        "relevant": true,
+        "skills": [
+          "AI",
+          "Gen AI",
+          "Agentic AI"
+        ]
+      }
+    },
+    {
+      "id": "5968976241",
+      "title": "AI Architect (Product Architecture)",
+      "employer": "Sia",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-17T18:14:36Z",
+      "url": "https://www.adzuna.in/details/5968976241?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5968976241",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "6000946186",
+      "title": "Senior DevOps Engineer ID98058",
+      "employer": "AgileEngine",
+      "location": "Vileparle West, Mumbai",
+      "created": "2026-12-12T14:57:05Z",
+      "url": "https://www.adzuna.in/details/6000946186?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "6000946186",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5999934508",
+      "title": "Senior DevOps Engineer",
+      "employer": "FIT Solutions",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-11T22:26:09Z",
+      "url": "https://www.adzuna.in/details/5999934508?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5999934508",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5977317619",
+      "title": "Commercial & Investment Bank - Applied Artificial Intelligence & Machine Learning - Vice President",
+      "employer": "JPMorganChase",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-24T22:06:06Z",
+      "url": "https://www.adzuna.in/details/5977317619?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5977317619",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5978633049",
+      "title": "Commercial & Investment Bank - Applied Artificial Intelligence & Machine Learning - Associate",
+      "employer": "JPMorganChase",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-25T22:18:22Z",
+      "url": "https://www.adzuna.in/details/5978633049?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5978633049",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5994797334",
+      "title": "Manager of Software Engineering - Java, SQL, React",
+      "employer": "JPMorganChase",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-08T22:19:04Z",
+      "url": "https://www.adzuna.in/details/5994797334?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5994797334",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5994258020",
+      "title": "Principal Data Scientist",
+      "employer": "HERE",
+      "location": "Goregaon East, Mumbai",
+      "created": "2026-12-08T12:33:35Z",
+      "url": "https://www.adzuna.in/details/5994258020?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5994258020",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5989790101",
+      "title": "Analytics Solutions Associate",
+      "employer": "JPMorganChase",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-04T22:12:46Z",
+      "url": "https://www.adzuna.in/details/5989790101?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5989790101",
+        "relevant": true,
+        "skills": [
+          "Python",
+          "machine learning"
+        ]
+      }
+    },
+    {
+      "id": "5991324776",
+      "title": "Product Manager - (M1)",
+      "employer": "LenDenClub",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-05T22:15:45Z",
+      "url": "https://www.adzuna.in/details/5991324776?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5991324776",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5987059196",
+      "title": "Lead Databricks Engineer (Senior Software Engineer II)",
+      "employer": "The Nielsen Company",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-03T07:18:42Z",
+      "url": "https://www.adzuna.in/details/5987059196?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5987059196",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5972853888",
+      "title": "Product Engineer",
+      "employer": "Weekday AI",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-20T18:18:32Z",
+      "url": "https://www.adzuna.in/details/5972853888?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5972853888",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5993357183",
+      "title": "Chief Design Engineer– Structural",
+      "employer": "SSOE Group",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-07T18:20:59Z",
+      "url": "https://www.adzuna.in/details/5993357183?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5993357183",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5998118271",
+      "title": "AI Developer (LangGraph)",
+      "employer": "Talakunchi Networks",
+      "location": "Andheri, Mumbai",
+      "created": "2026-12-10T22:22:00Z",
+      "url": "https://www.adzuna.in/details/5998118271?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5998118271",
+        "relevant": true,
+        "skills": [
+          "Python",
+          "Generative AI",
+          "LLMs",
+          "LangGraph"
+        ]
+      }
+    },
+    {
+      "id": "5984617422",
+      "title": "Senior Cloud and DevOps Engineer",
+      "employer": "Beyond Key",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-01T18:25:17Z",
+      "url": "https://www.adzuna.in/details/5984617422?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5984617422",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "6001368443",
+      "title": "Artificial Intelligence Engineer – Artificial Inteligence Solutions & Automation",
+      "employer": "WTW",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-12T21:04:52Z",
+      "url": "https://www.adzuna.in/land/ad/6001368443?se=kijKjL328RGek-ag2Zro5Q&utm_medium=api&utm_source=3b0f15d5&v=FF9194F7AC7EA4B7F9F6C4D624ED266F87377A3A",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "6001368443",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "6001462167",
+      "title": "Artificial Intelligence Engineer – Artificial Inteligence Solutions & Automation",
+      "employer": "WTW",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-12T22:34:40Z",
+      "url": "https://www.adzuna.in/details/6001462167?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "6001462167",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5982437550",
+      "title": "Full Stack Engineer, Aladdin Data, Vice President",
+      "employer": "BlackRock",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-29T12:42:49Z",
+      "url": "https://www.adzuna.in/details/5982437550?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5982437550",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5964475369",
+      "title": "CTO (Chief Technology Officer)",
+      "employer": "Weekday AI",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-13T18:12:51Z",
+      "url": "https://www.adzuna.in/details/5964475369?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5964475369",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5999171082",
+      "title": "Senior Data Engineer, Data Management - Aladdin",
+      "employer": "BlackRock",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-11T12:44:27Z",
+      "url": "https://www.adzuna.in/details/5999171082?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5999171082",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5984617660",
+      "title": "Senior Machine Learning Engineer",
+      "employer": "ClanX",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-01T18:25:19Z",
+      "url": "https://www.adzuna.in/details/5984617660?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5984617660",
+        "relevant": true,
+        "skills": [
+          "TypeScript",
+          "Node.js",
+          "NestJS"
+        ]
+      }
+    },
+    {
+      "id": "5984920300",
+      "title": "Forward Deployed Engineer, India",
+      "employer": "SpaceX",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-01T22:44:03Z",
+      "url": "https://www.adzuna.in/details/5984920300?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5984920300",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5982731687",
+      "title": "Software Engineer - Data",
+      "employer": "IMC",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-29T22:30:25Z",
+      "url": "https://www.adzuna.in/details/5982731687?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5982731687",
+        "relevant": false,
+        "skills": [
+          "Java",
+          "Python",
+          "Spark",
+          "Flink"
+        ]
+      }
+    },
+    {
+      "id": "5992560244",
+      "title": "Senior Solutions Engineer",
+      "employer": "Databricks",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-06T22:21:13Z",
+      "url": "https://www.adzuna.in/details/5992560244?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5992560244",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5999934689",
+      "title": "Associate Principal - SAP",
+      "employer": "Bristlecone",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-11T22:26:20Z",
+      "url": "https://www.adzuna.in/details/5999934689?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5999934689",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5987463061",
+      "title": "Data Consultant",
+      "employer": "WSP USA",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-03T12:44:22Z",
+      "url": "https://www.adzuna.in/details/5987463061?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5987463061",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5983264205",
+      "title": "AI Developer - Fully Remote",
+      "employer": "Mercor",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-30T15:09:42Z",
+      "url": "https://www.adzuna.in/details/5983264205?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5983264205",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5983264206",
+      "title": "AI Developer - Fully Remote",
+      "employer": "Mercor",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-30T15:09:42Z",
+      "url": "https://www.adzuna.in/details/5983264206?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5983264206",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5999172751",
+      "title": "GenAI & Agentic AI Developer",
+      "employer": "Kyndryl",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-11T12:46:07Z",
+      "url": "https://www.adzuna.in/details/5999172751?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5999172751",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5982515093",
+      "title": "AI Software Developer - MacOS Expert",
+      "employer": "Mercor",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-29T15:10:37Z",
+      "url": "https://www.adzuna.in/details/5982515093?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5982515093",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5982515092",
+      "title": "AI Software Developer - Mac Expert",
+      "employer": "Mercor",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-29T15:10:37Z",
+      "url": "https://www.adzuna.in/details/5982515092?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5982515092",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5987935206",
+      "title": "Python Developer (AI/ ML)",
+      "employer": "Wissen Technology",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-03T18:39:51Z",
+      "url": "https://www.adzuna.in/details/5987935206?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5987935206",
+        "relevant": true,
+        "skills": [
+          "Python"
+        ]
+      }
+    },
+    {
+      "id": "5982515099",
+      "title": "Quantum Computing Developer - AI Lab",
+      "employer": "Mercor",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-29T15:10:38Z",
+      "url": "https://www.adzuna.in/details/5982515099?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5982515099",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5977136569",
+      "title": "Java Full Stack Developer (Agentic AI)",
+      "employer": "VY SYSTEMS PRIVATE LIMITED",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-24T18:42:50Z",
+      "url": "https://www.adzuna.in/details/5977136569?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": 500000,
+      "salary_max": 2500000,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5977136569",
+        "relevant": false,
+        "skills": [
+          "Java",
+          "Agentic AI",
+          "API",
+          "Spring Boot",
+          "Microser"
+        ]
+      }
+    },
+    {
+      "id": "5999731526",
+      "title": "Java Full Stack Developer with Agentic AI",
+      "employer": "VY SYSTEMS PRIVATE LIMITED",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-11T18:50:42Z",
+      "url": "https://www.adzuna.in/details/5999731526?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": 500000,
+      "salary_max": 2500000,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5999731526",
+        "relevant": false,
+        "skills": [
+          "Java",
+          "Spring Boot",
+          "Microservices Architecture",
+          "React.js",
+          "Agentic AI",
+          "REST APIs"
+        ]
+      }
+    },
+    {
+      "id": "5974085296",
+      "title": "Java Full Stack Developer â Agentic AI",
+      "employer": "VY SYSTEMS PRIVATE LIMITED",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-21T18:41:33Z",
+      "url": "https://www.adzuna.in/details/5974085296?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": 500000,
+      "salary_max": 2500000,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5974085296",
+        "relevant": false,
+        "skills": [
+          "Core Java",
+          "Spring Boot",
+          "Spring Framework",
+          "Microservices Architecture",
+          "React.js",
+          "Agentic AI",
+          "REST APIs"
+        ]
+      }
+    },
+    {
+      "id": "5968976437",
+      "title": "SMSTR85 - Full Stack Developer",
+      "employer": "Smartstream Limited",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-17T18:14:42Z",
+      "url": "https://www.adzuna.in/details/5968976437?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5968976437",
+        "relevant": false,
+        "skills": [
+          "Java Software Developer",
+          "Java 11",
+          "Apache Spark",
+          "Kafka",
+          "Apache Camel",
+          "Angular",
+          "AWS"
+        ]
+      }
+    },
+    {
+      "id": "5973100746",
+      "title": "Sr Manager – Learning and Development (Using AI tools Exposure), Corporate office, Mumbai",
+      "employer": "Talent Leads Consultants",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-20T22:26:49Z",
+      "url": "https://www.adzuna.in/details/5973100746?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": 600000,
+      "salary_max": 600000,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5973100746",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5990725789",
+      "title": "Product Security Specialist",
+      "employer": "Baker Hughes",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-05T12:41:58Z",
+      "url": "https://www.adzuna.in/details/5990725789?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5990725789",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5980539547",
+      "title": "Freelance Web Designer",
+      "employer": "thehivecareers.co",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-27T15:08:49Z",
+      "url": "https://www.adzuna.in/details/5980539547?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5980539547",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5989014432",
+      "title": "AI-generated visual content (AI Content Specialist ) -Andheri East",
+      "employer": "Neuraleap Technologies Group",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-04T09:40:46Z",
+      "url": "https://www.adzuna.in/details/5989014432?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": 500000,
+      "salary_max": 600000,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5989014432",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5998060775",
+      "title": "Data Engineer (Snowflake & Databricks)",
+      "employer": "Talakunchi Networks",
+      "location": "Andheri, Mumbai",
+      "created": "2026-12-10T22:09:23Z",
+      "url": "https://www.adzuna.in/details/5998060775?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5998060775",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5984617228",
+      "title": "Senior Technical Consultant (Salesforce Core/Industry Clouds)",
+      "employer": "SalesForce-ad",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-01T18:25:16Z",
+      "url": "https://www.adzuna.in/details/5984617228?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5984617228",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5984505057",
+      "title": "Salesforce Senior Architect Manager",
+      "employer": "Salesforce",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-01T17:05:16Z",
+      "url": "https://www.adzuna.in/details/5984505057?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5984505057",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5983007416",
+      "title": "Senior Java Backend Engineer",
+      "employer": "ascendion",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-30T09:42:26Z",
+      "url": "https://www.adzuna.in/details/5983007416?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5983007416",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5968976442",
+      "title": "VN2981 - Product Data Analyst",
+      "employer": "Smartstream Limited",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-17T18:14:42Z",
+      "url": "https://www.adzuna.in/details/5968976442?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5968976442",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5995512777",
+      "title": "Senior Artificial Intelligence Data Scientist",
+      "employer": "Welocity",
+      "location": "Bazargate, Mumbai",
+      "created": "2026-12-09T10:29:25Z",
+      "url": "https://www.adzuna.in/details/5995512777?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": 83565,
+      "salary_max": 102136,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5995512777",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5989224640",
+      "title": "Industry Principal - Digital and AI Natives",
+      "employer": "Palo Alto Networks",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-04T12:43:48Z",
+      "url": "https://www.adzuna.in/details/5989224640?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5989224640",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5983334120",
+      "title": "Junior Software Developer",
+      "employer": "SIHAMCO",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-30T18:17:23Z",
+      "url": "https://www.adzuna.in/details/5983334120?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5983334120",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5977570702",
+      "title": "Senior Full Stack Engineer ID85606",
+      "employer": "AgileEngine",
+      "location": "Vileparle West, Mumbai",
+      "created": "2026-11-25T02:45:55Z",
+      "url": "https://www.adzuna.in/details/5977570702?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5977570702",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5996474868",
+      "title": "Senior Product Owner ID95926",
+      "employer": "AgileEngine",
+      "location": "Vileparle West, Mumbai",
+      "created": "2026-12-10T02:55:33Z",
+      "url": "https://www.adzuna.in/details/5996474868?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5996474868",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5997830189",
+      "title": "Packaging Specialist",
+      "employer": "BASF",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-10T18:22:27Z",
+      "url": "https://www.adzuna.in/details/5997830189?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5997830189",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5995982536",
+      "title": "Senior Software Engineer",
+      "employer": "Morningstar",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-09T18:22:15Z",
+      "url": "https://www.adzuna.in/details/5995982536?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5995982536",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5994924157",
+      "title": "AWS DevOps Engineer",
+      "employer": "Version 1",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-09T01:21:56Z",
+      "url": "https://www.adzuna.in/details/5994924157?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5994924157",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5978989743",
+      "title": "Lead Full Stack Engineer ID86301",
+      "employer": "AgileEngine",
+      "location": "Vileparle West, Mumbai",
+      "created": "2026-11-26T08:46:45Z",
+      "url": "https://www.adzuna.in/details/5978989743?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5978989743",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5984504939",
+      "title": "Senior Technical Consultant (Salesforce Core/Industry Clouds)",
+      "employer": "Salesforce",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-01T17:05:15Z",
+      "url": "https://www.adzuna.in/details/5984504939?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5984504939",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5970563022",
+      "title": "Lead Software Engineer - Java, AWS",
+      "employer": "JPMorganChase",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-18T22:33:28Z",
+      "url": "https://www.adzuna.in/details/5970563022?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5970563022",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5989807762",
+      "title": "Software Engineer III - Python Developer",
+      "employer": "JPMorganChase",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-04T22:25:16Z",
+      "url": "https://www.adzuna.in/details/5989807762?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5989807762",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5984504915",
+      "title": "Salesforce Senior Technical Architect (CTA Aspirants)",
+      "employer": "Salesforce",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-01T17:05:14Z",
+      "url": "https://www.adzuna.in/details/5984504915?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5984504915",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5988852649",
+      "title": "Mid-level/Senior Data Engineer ID94415",
+      "employer": "AgileEngine",
+      "location": "Vileparle West, Mumbai",
+      "created": "2026-12-04T06:53:00Z",
+      "url": "https://www.adzuna.in/details/5988852649?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5988852649",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5999169767",
+      "title": "Applied GenAI Engineer, RAG and LLM Applications",
+      "employer": "Whitecrow Research",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-11T12:43:37Z",
+      "url": "https://www.adzuna.in/details/5999169767?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5999169767",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "5976089683",
+      "title": "Salesforce Technical Architect",
+      "employer": "Salesforce",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-23T18:16:42Z",
+      "url": "https://www.adzuna.in/details/5976089683?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5976089683",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5967020255",
+      "title": "Software Engineer",
+      "employer": "Newfold Digital",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-15T22:29:40Z",
+      "url": "https://www.adzuna.in/details/5967020255?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5967020255",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5983264212",
+      "title": "Quantum Software Engineer - Fully Remote",
+      "employer": "Mercor",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-30T15:09:42Z",
+      "url": "https://www.adzuna.in/details/5983264212?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5983264212",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5970539526",
+      "title": "Specialist Forward Deployed Engineer",
+      "employer": "NICE",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-18T22:18:15Z",
+      "url": "https://www.adzuna.in/details/5970539526?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5970539526",
+        "relevant": true,
+        "skills": []
+      }
+    },
+    {
+      "id": "6001457434",
+      "title": "Lead Software Engineer - Java Fullstack, ReactJS",
+      "employer": "JPMorganChase",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-12T22:29:39Z",
+      "url": "https://www.adzuna.in/details/6001457434?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "6001457434",
+        "relevant": false,
+        "skills": []
+      }
+    },
+    {
+      "id": "5989222080",
+      "title": "Senior AI Subject Matter Expert - Construction",
+      "employer": "Autodesk",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-04T12:41:35Z",
+      "url": "https://www.adzuna.in/details/5989222080?utm_medium=api&utm_source=3b0f15d5",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "currency": "INR",
+      "analysis": {
+        "id": "5989222080",
+        "relevant": true,
+        "skills": []
+      }
+    }
+  ]
+}
