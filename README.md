@@ -8,6 +8,10 @@ The agent converts a hiring request into an evidence-backed
 market brief containing job demand, salary information,
 required skills, hiring recommendations and market outlook.
 
+## Live Demo
+
+[Open Talent Market Scout Agent](https://talent-market-scout-ee.streamlit.app/)
+
 ## Features
 
 - Structured hiring request extraction
